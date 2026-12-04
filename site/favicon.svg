@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .bg{fill:#ece3cf}.ink{fill:#14110d}.a{fill:#1b6b86}.b{fill:#b3261e}
+    @media (prefers-color-scheme: dark){.bg{fill:#14110d}.ink{fill:#ece3cf}.a{fill:#4fb6d4}.b{fill:#e8574d}}
+  </style>
+  <rect class="bg" width="32" height="32" rx="4"/>
+  <path class="ink" d="M3 3h26v4H3z"/>
+  <path class="a" d="M5 12h8v3H5zM5 17h5v3H5zM5 22h8v3H5z"/>
+  <path class="b" d="M16 12h11v3H16zM19 17h8v3h-8zM16 22h6v3h-6z"/>
+</svg>

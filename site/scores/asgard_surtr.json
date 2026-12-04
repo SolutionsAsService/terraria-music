@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "id": "asgard_surtr",
+  "title": "Muspelheim Burns",
+  "game": "Asgard",
+  "role": "Boss: Surtr",
+  "description": "A fast 4/4 in A harmonic minor: an anvil of kicks, a piano ostinato and a pounding bass under a bowed horn."
+ },
+ "tempo": 126,
+ "meter": 4,
+ "key": "A",
+ "mode": "harmonic_minor",
+ "seed": "surtr",
+ "motif": "1 3 5 #7",
+ "room": {
+  "rt60": 1.6,
+  "wet": 0.45
+ },
+ "master": {
+  "lufs": -15,
+  "tape": 0.05
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "ocarina",
+   "oct": 0,
+   "pan": 0.1,
+   "send": 0.3,
+   "gain": 0.95
+  },
+  "bow": {
+   "role": "pad",
+   "inst": "bowed",
+   "center": 47,
+   "n": 3,
+   "send": 0.3,
+   "gain": 0.65
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.1,
+   "gain": 1.0,
+   "pattern": "r r r r 5 r r r"
+  },
+  "kick": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "k - k - k k - k",
+   "send": 0.1,
+   "gain": 1.0
+  },
+  "shk": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "s s s s s s s s",
+   "send": 0.1,
+   "gain": 0.25
+  },
+  "ost": {
+   "role": "arp",
+   "inst": "piano",
+   "center": 57,
+   "n": 4,
+   "pattern": "0 1 2 3 2 1",
+   "sub": 2,
+   "send": 0.2,
+   "gain": 0.5
+  }
+ },
+ "phrases": {
+  "a": "1:1 3:1 5:1 #7:1 | 1':2 7:1 5:1 | 6:1 5:1 4:1 3:1 | 1:4",
+  "b": "6:1 6:1 5:1 4:1 | 3:2 #7,:2 | 1:1 3:1 5:1 6:1 | 5:4"
+ },
+ "progs": {
+  "a": "Am | Dm | E | Am",
+  "b": "Dm | Am | E | E7"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "Am | E",
+   "layers": {
+    "bow": 0.6,
+    "kick": 0.8,
+    "bass": 0.6
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.7,
+    "bass": 0.9,
+    "kick": 1,
+    "shk": 0.6,
+    "ost": 0.6
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "bass": 1,
+    "kick": 1,
+    "shk": 0.9,
+    "ost": 0.8
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.9,
+    "bass": 1,
+    "kick": 1,
+    "shk": 1,
+    "ost": 0.9
+   },
+   "melody": "a",
+   "xform": {
+    "oct": 1,
+    "orn": 0.4
+   }
+  },
+  {
+   "name": "rest",
+   "chords": "Am | E",
+   "layers": {
+    "bow": 0.5
+   }
+  }
+ ]
+}

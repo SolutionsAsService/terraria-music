@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "id": "asgard_valhalla",
+  "title": "The Feast Hall",
+  "game": "Asgard",
+  "role": "Ambient: Valhalla Hall",
+  "description": "A warm 4/4 in D dorian: a wooden flute and harp over a slow kick, for a hall where the chosen feast."
+ },
+ "tempo": 88,
+ "meter": 4,
+ "key": "D",
+ "mode": "dorian",
+ "seed": "valhalla",
+ "motif": "5, 1 2 3",
+ "room": {
+  "rt60": 2.6,
+  "wet": 0.9
+ },
+ "master": {
+  "lufs": -20,
+  "tape": 0.3
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "wflute",
+   "oct": 1,
+   "pan": 0.15,
+   "send": 0.45,
+   "gain": 1.0
+  },
+  "harp": {
+   "role": "arp",
+   "inst": "harp",
+   "center": 58,
+   "n": 4,
+   "pattern": "0 2 1 3",
+   "sub": 2,
+   "send": 0.4,
+   "gain": 0.55
+  },
+  "pad": {
+   "role": "pad",
+   "inst": "pad",
+   "center": 50,
+   "n": 4,
+   "send": 0.5,
+   "gain": 0.45
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.15,
+   "gain": 0.75,
+   "pattern": "r - 5 -"
+  },
+  "kick": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "k - - - k - - -",
+   "send": 0.2,
+   "gain": 0.45
+  }
+ },
+ "phrases": {
+  "a": "5,:1 1:1.5 2:.5 3:1 2:1 | 1:2 7,:1 5,:1 | 6,:2 1:1 2:1 | 3:4",
+  "b": "5:2 4:1 3:1 | 2:2 1:2 | 4:1.5 3:.5 2:1 1:1 | 1:4"
+ },
+ "progs": {
+  "a": "Dm7 | Dm7 | Gadd9 | Dm7",
+  "b": "Bbmaj7 | Am7 | Gadd9 | Dm7"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "Dm7 | Gadd9",
+   "layers": {
+    "pad": 0.5,
+    "harp": 0.5
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "harp": 0.6,
+    "pad": 0.4,
+    "bass": 0.5,
+    "kick": 0.5
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "harp": 0.7,
+    "pad": 0.5,
+    "bass": 0.6,
+    "kick": 0.6
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "harp": 0.6,
+    "pad": 0.5,
+    "bass": 0.5,
+    "kick": 0.5
+   },
+   "melody": "a",
+   "xform": {
+    "orn": 0.3
+   }
+  },
+  {
+   "name": "coda",
+   "chords": "Gadd9 | Dm7",
+   "layers": {
+    "pad": 0.5,
+    "harp": 0.4
+   },
+   "rit": 2,
+   "dyn": [
+    0.7,
+    0.4
+   ]
+  }
+ ]
+}

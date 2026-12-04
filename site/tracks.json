@@ -1,0 +1,860 @@
+[
+ {
+  "id": "khemet_sands",
+  "key": "8f2edae002e7c45b",
+  "game": "khemet",
+  "duration_s": 49.5,
+  "peak_dbfs": -10.92,
+  "lufs": -20.0,
+  "seam_ratio": 0.237,
+  "quiet_seconds": 0,
+  "ogg_bytes": 538816,
+  "ogg_peak_dbfs": -10.82,
+  "ogg_seam_ratio": 0.194,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 6.15,
+    "key": "E",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 6.15,
+    "end_s": 18.46,
+    "key": "E",
+    "mode": "phrygian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 18.46,
+    "end_s": 30.77,
+    "key": "E",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 30.77,
+    "end_s": 43.08,
+    "key": "E",
+    "mode": "phrygian"
+   },
+   {
+    "name": "coda",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 43.08,
+    "end_s": 49.55,
+    "key": "E",
+    "mode": "phrygian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### Sands of Ra\n\nA calm 4/4 in E phrygian: kalimba and a breathy flute over a drone, with a slow hand-drum.\n\n- Key and mode: E phrygian; tempo 78 bpm; 4/4; length 0:49 (16 bars), loops seamlessly.\n- Instruments: wflute, kalimba, pad, bass, brush/shaker/kick.\n- Motif (degrees 1 b2 1 b7,, in note names): E4 E4 E4 C#4.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:06) A; bars 7-10 (0:18) B; bars 11-14 (0:30) A2; bars 15-16 (0:43) coda.\n- Main melody opening (a): E4 E4 E4 F#4 E4 E4 D4 E4 E4 E4 ...\n",
+  "title": "Sands of Ra",
+  "role": "Ambient: the desert",
+  "blurb": "A calm 4/4 in E phrygian: kalimba and a breathy flute over a drone, with a slow hand-drum.",
+  "tempo": 78,
+  "meter": 4,
+  "tonic": "E",
+  "mode": "phrygian",
+  "instruments": [
+   "bass",
+   "kalimba",
+   "pad",
+   "percussion",
+   "wflute"
+  ],
+  "plays": null,
+  "n_layers": 5
+ },
+ {
+  "id": "khemet_tomb",
+  "key": "0ee48db05578bb07",
+  "game": "khemet",
+  "duration_s": 58.6,
+  "peak_dbfs": -5.03,
+  "lufs": -17.0,
+  "seam_ratio": 0.067,
+  "quiet_seconds": 0,
+  "ogg_bytes": 487867,
+  "ogg_peak_dbfs": -5.02,
+  "ogg_seam_ratio": 0.317,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 7.27,
+    "key": "C",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 7.27,
+    "end_s": 21.82,
+    "key": "C",
+    "mode": "phrygian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 21.82,
+    "end_s": 36.36,
+    "key": "C",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 36.36,
+    "end_s": 50.91,
+    "key": "C",
+    "mode": "phrygian"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 50.91,
+    "end_s": 58.56,
+    "key": "C",
+    "mode": "phrygian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### The Forgotten Pharaoh\n\nA heavy 4/4 in C phrygian: a low drone, slow kicks and a bowed lament with the flute far above.\n\n- Key and mode: C phrygian; tempo 66 bpm; 4/4; length 0:58 (16 bars), loops seamlessly.\n- Instruments: flute, bowed, bass, brush/shaker/kick, glass.\n- Motif (degrees 1 b2 b3 1, in note names): C4 C4 D4 C4.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:07) A; bars 7-10 (0:21) B; bars 11-14 (0:36) A2; bars 15-16 (0:50) rest.\n- Main melody opening (a): C4 C4 D4 C4 Bb3 G3 Bb3 C4 C4 ...\n",
+  "title": "The Forgotten Pharaoh",
+  "role": "Boss: the Forgotten Pharaoh",
+  "blurb": "A heavy 4/4 in C phrygian: a low drone, slow kicks and a bowed lament with the flute far above.",
+  "tempo": 66,
+  "meter": 4,
+  "tonic": "C",
+  "mode": "phrygian",
+  "instruments": [
+   "bass",
+   "bowed",
+   "flute",
+   "glass",
+   "percussion"
+  ],
+  "plays": "The Forgotten Pharaoh",
+  "n_layers": 5
+ },
+ {
+  "id": "khemet_judgement",
+  "key": "18a305446ee9be43",
+  "game": "khemet",
+  "duration_s": 36.9,
+  "peak_dbfs": -4.49,
+  "lufs": -16.0,
+  "seam_ratio": 0.147,
+  "quiet_seconds": 0,
+  "ogg_bytes": 384940,
+  "ogg_peak_dbfs": -4.54,
+  "ogg_seam_ratio": 0.42,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 4.62,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 4.62,
+    "end_s": 13.85,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 13.85,
+    "end_s": 23.08,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 23.08,
+    "end_s": 32.31,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 32.31,
+    "end_s": 36.92,
+    "key": "D",
+    "mode": "phrygian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### Judgement of the Duat\n\nBoss theme: a driving 4/4 in D phrygian, bowed low strings, a flute lead, kick and shaker.\n\n- Key and mode: D phrygian; tempo 104 bpm; 4/4; length 0:36 (16 bars), loops seamlessly.\n- Instruments: wflute, bowed, bass, brush/shaker/kick, harp.\n- Motif (degrees 1 2 1 b7,, in note names): D4 Eb4 D4 B3.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:04) A; bars 7-10 (0:13) B; bars 11-14 (0:23) A2; bars 15-16 (0:32) rest.\n- Main melody opening (a): D4 Eb4 D4 B3 D4 Eb4 F4 Eb4 D4 A4 ...\n",
+  "title": "Judgement of the Duat",
+  "role": "Boss: Anubis, the Judge",
+  "blurb": "Boss theme: a driving 4/4 in D phrygian, bowed low strings, a flute lead, kick and shaker.",
+  "tempo": 104,
+  "meter": 4,
+  "tonic": "D",
+  "mode": "phrygian",
+  "instruments": [
+   "bass",
+   "bowed",
+   "harp",
+   "percussion",
+   "wflute"
+  ],
+  "plays": "Anubis, the Judge",
+  "n_layers": 6
+ },
+ {
+  "id": "khemet_sunrise",
+  "key": "80395a2fc362ad64",
+  "game": "khemet",
+  "duration_s": 37.2,
+  "peak_dbfs": -4.26,
+  "lufs": -16.0,
+  "seam_ratio": 0.94,
+  "quiet_seconds": 0,
+  "ogg_bytes": 408394,
+  "ogg_peak_dbfs": -4.25,
+  "ogg_seam_ratio": 1.319,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 4.62,
+    "key": "G",
+    "mode": "lydian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 4.62,
+    "end_s": 13.85,
+    "key": "G",
+    "mode": "lydian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 13.85,
+    "end_s": 23.08,
+    "key": "G",
+    "mode": "lydian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 23.08,
+    "end_s": 32.31,
+    "key": "G",
+    "mode": "lydian"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 32.31,
+    "end_s": 37.17,
+    "key": "G",
+    "mode": "lydian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### The Barque of Ra\n\nA bright 4/4 in G lydian: celesta and ocarina over a rising pad and a steady hand-drum, a sun that does not set.\n\n- Key and mode: G lydian; tempo 104 bpm; 4/4; length 0:37 (16 bars), loops seamlessly.\n- Instruments: ocarina, celesta, pad, bass, brush/shaker/kick.\n- Motif (degrees 1 2 3 #4, in note names): G3 A3 B3 D4.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:04) A; bars 7-10 (0:13) B; bars 11-14 (0:23) A2; bars 15-16 (0:32) rest.\n- Main melody opening (a): G3 A3 B3 D4 D4 B3 A3 G3 A3 B3 ...\n",
+  "title": "The Barque of Ra",
+  "role": "Boss: the Sun",
+  "blurb": "A bright 4/4 in G lydian: celesta and ocarina over a rising pad and a steady hand-drum, a sun that does not set.",
+  "tempo": 104,
+  "meter": 4,
+  "tonic": "G",
+  "mode": "lydian",
+  "instruments": [
+   "bass",
+   "celesta",
+   "ocarina",
+   "pad",
+   "percussion"
+  ],
+  "plays": "The Sun Pharaoh",
+  "n_layers": 5
+ },
+ {
+  "id": "khemet_apep",
+  "key": "0ec59f7a198e0c37",
+  "game": "khemet",
+  "duration_s": 53.3,
+  "peak_dbfs": -3.96,
+  "lufs": -15.0,
+  "seam_ratio": 0.035,
+  "quiet_seconds": 0,
+  "ogg_bytes": 512358,
+  "ogg_peak_dbfs": -3.88,
+  "ogg_seam_ratio": 0.361,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 6.67,
+    "key": "F#",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 6.67,
+    "end_s": 20.0,
+    "key": "F#",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 20.0,
+    "end_s": 33.33,
+    "key": "F#",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 33.33,
+    "end_s": 46.67,
+    "key": "F#",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 46.67,
+    "end_s": 53.33,
+    "key": "F#",
+    "mode": "harmonic_minor"
+   }
+  ],
+  "bars": 16,
+  "summary": "### Coils of Apep\n\nA rolling 6/8 in F sharp harmonic minor: a coiling pizzicato ostinato, heavy kicks and a bowed horn, the serpent that eats the sun.\n\n- Key and mode: F# harmonic_minor; tempo 108 bpm; 6/4; length 0:53 (16 bars), loops seamlessly.\n- Instruments: ocarina, bowed, bass, brush/shaker/kick, pizz.\n- Motif (degrees 1 b2 3 b2, in note names): F#3 G3 A3 G3.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:06) A; bars 7-10 (0:20) B; bars 11-14 (0:33) A2; bars 15-16 (0:46) rest.\n- Main melody opening (a): F#3 G3 F#3 E3 C#3 F#3 C#3 F#3 G3 A3 ...\n",
+  "title": "Coils of Apep",
+  "role": "Boss: Apep",
+  "blurb": "A rolling 6/8 in F sharp harmonic minor: a coiling pizzicato ostinato, heavy kicks and a bowed horn, the serpent that eats the sun.",
+  "tempo": 108,
+  "meter": 6,
+  "tonic": "F#",
+  "mode": "harmonic_minor",
+  "instruments": [
+   "bass",
+   "bowed",
+   "ocarina",
+   "percussion",
+   "pizz"
+  ],
+  "plays": "Apep, the Devourer",
+  "n_layers": 6
+ },
+ {
+  "id": "asgard_valhalla",
+  "key": "1d397cf2aa07c7ee",
+  "game": "asgard",
+  "duration_s": 43.9,
+  "peak_dbfs": -9.62,
+  "lufs": -20.0,
+  "seam_ratio": 0.634,
+  "quiet_seconds": 1,
+  "ogg_bytes": 464014,
+  "ogg_peak_dbfs": -9.56,
+  "ogg_seam_ratio": 0.695,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 5.45,
+    "key": "D",
+    "mode": "dorian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 5.45,
+    "end_s": 16.36,
+    "key": "D",
+    "mode": "dorian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 16.36,
+    "end_s": 27.27,
+    "key": "D",
+    "mode": "dorian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 27.27,
+    "end_s": 38.18,
+    "key": "D",
+    "mode": "dorian"
+   },
+   {
+    "name": "coda",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 38.18,
+    "end_s": 43.92,
+    "key": "D",
+    "mode": "dorian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### The Feast Hall\n\nA warm 4/4 in D dorian: a wooden flute and harp over a slow kick, for a hall where the chosen feast.\n\n- Key and mode: D dorian; tempo 88 bpm; 4/4; length 0:43 (16 bars), loops seamlessly.\n- Instruments: wflute, harp, pad, bass, brush/shaker/kick.\n- Motif (degrees 5, 1 2 3, in note names): A3 D4 E4 F4.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:05) A; bars 7-10 (0:16) B; bars 11-14 (0:27) A2; bars 15-16 (0:38) coda.\n- Main melody opening (a): A3 D4 E4 F4 E4 D4 C4 A3 B3 D4 ...\n",
+  "title": "The Feast Hall",
+  "role": "Ambient: Valhalla Hall",
+  "blurb": "A warm 4/4 in D dorian: a wooden flute and harp over a slow kick, for a hall where the chosen feast.",
+  "tempo": 88,
+  "meter": 4,
+  "tonic": "D",
+  "mode": "dorian",
+  "instruments": [
+   "bass",
+   "harp",
+   "pad",
+   "percussion",
+   "wflute"
+  ],
+  "plays": null,
+  "n_layers": 5
+ },
+ {
+  "id": "asgard_fenrir",
+  "key": "cf04ec7667ec94e8",
+  "game": "asgard",
+  "duration_s": 33.1,
+  "peak_dbfs": -3.57,
+  "lufs": -16.0,
+  "seam_ratio": 0.086,
+  "quiet_seconds": 0,
+  "ogg_bytes": 312563,
+  "ogg_peak_dbfs": -3.59,
+  "ogg_seam_ratio": 0.469,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 4.14,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 4.14,
+    "end_s": 12.41,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 12.41,
+    "end_s": 20.69,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 20.69,
+    "end_s": 28.97,
+    "key": "D",
+    "mode": "phrygian"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 28.97,
+    "end_s": 33.1,
+    "key": "D",
+    "mode": "phrygian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### The Bound Wolf\n\nA hunting 4/4 in D phrygian: low strings, a driving kick and a wooden flute that snarls up the scale.\n\n- Key and mode: D phrygian; tempo 116 bpm; 4/4; length 0:33 (16 bars), loops seamlessly.\n- Instruments: wflute, bowed, bass, brush/shaker/kick, pizz.\n- Motif (degrees 1 b2 1 5,, in note names): D4 D4 D4 A3.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:04) A; bars 7-10 (0:12) B; bars 11-14 (0:20) A2; bars 15-16 (0:28) rest.\n- Main melody opening (a): D4 D4 D4 A3 D4 E4 D4 D4 D4 D4 ...\n",
+  "title": "The Bound Wolf",
+  "role": "Boss: Fenrir",
+  "blurb": "A hunting 4/4 in D phrygian: low strings, a driving kick and a wooden flute that snarls up the scale.",
+  "tempo": 116,
+  "meter": 4,
+  "tonic": "D",
+  "mode": "phrygian",
+  "instruments": [
+   "bass",
+   "bowed",
+   "percussion",
+   "pizz",
+   "wflute"
+  ],
+  "plays": "Fenrir, the Bound Wolf",
+  "n_layers": 6
+ },
+ {
+  "id": "asgard_nidhogg",
+  "key": "3f0f61439a84a8d7",
+  "game": "asgard",
+  "duration_s": 53.7,
+  "peak_dbfs": -6.57,
+  "lufs": -17.0,
+  "seam_ratio": 0.403,
+  "quiet_seconds": 0,
+  "ogg_bytes": 430581,
+  "ogg_peak_dbfs": -6.62,
+  "ogg_seam_ratio": 0.482,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 6.67,
+    "key": "F",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 6.67,
+    "end_s": 20.0,
+    "key": "F",
+    "mode": "phrygian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 20.0,
+    "end_s": 33.33,
+    "key": "F",
+    "mode": "phrygian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 33.33,
+    "end_s": 46.67,
+    "key": "F",
+    "mode": "phrygian"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 46.67,
+    "end_s": 53.68,
+    "key": "F",
+    "mode": "phrygian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### Roots of Yggdrasil\n\nA slow 4/4 in F phrygian: a drone of bowed strings, a gnawing bass and glass chimes high in the branches.\n\n- Key and mode: F phrygian; tempo 72 bpm; 4/4; length 0:53 (16 bars), loops seamlessly.\n- Instruments: ocarina, bowed, bass, brush/shaker/kick, glass.\n- Motif (degrees 1 b2 b3 b2, in note names): F4 F4 G4 F4.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:06) A; bars 7-10 (0:20) B; bars 11-14 (0:33) A2; bars 15-16 (0:46) rest.\n- Main melody opening (a): F4 F4 F4 G4 F4 F4 Eb4 C4 F4 ...\n",
+  "title": "Roots of Yggdrasil",
+  "role": "Boss: Nidhogg",
+  "blurb": "A slow 4/4 in F phrygian: a drone of bowed strings, a gnawing bass and glass chimes high in the branches.",
+  "tempo": 72,
+  "meter": 4,
+  "tonic": "F",
+  "mode": "phrygian",
+  "instruments": [
+   "bass",
+   "bowed",
+   "glass",
+   "ocarina",
+   "percussion"
+  ],
+  "plays": "Nidhögg",
+  "n_layers": 5
+ },
+ {
+  "id": "asgard_surtr",
+  "key": "03fb097c531c0eea",
+  "game": "asgard",
+  "duration_s": 30.5,
+  "peak_dbfs": -2.17,
+  "lufs": -15.0,
+  "seam_ratio": 0.059,
+  "quiet_seconds": 0,
+  "ogg_bytes": 294445,
+  "ogg_peak_dbfs": -2.17,
+  "ogg_seam_ratio": 0.375,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 3.81,
+    "key": "A",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 3.81,
+    "end_s": 11.43,
+    "key": "A",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 11.43,
+    "end_s": 19.05,
+    "key": "A",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 19.05,
+    "end_s": 26.67,
+    "key": "A",
+    "mode": "harmonic_minor"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 26.67,
+    "end_s": 30.48,
+    "key": "A",
+    "mode": "harmonic_minor"
+   }
+  ],
+  "bars": 16,
+  "summary": "### Muspelheim Burns\n\nA fast 4/4 in A harmonic minor: an anvil of kicks, a piano ostinato and a pounding bass under a bowed horn.\n\n- Key and mode: A harmonic_minor; tempo 126 bpm; 4/4; length 0:30 (16 bars), loops seamlessly.\n- Instruments: ocarina, bowed, bass, brush/shaker/kick, piano.\n- Motif (degrees 1 3 5 #7, in note names): A3 C4 E4 A4.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:03) A; bars 7-10 (0:11) B; bars 11-14 (0:19) A2; bars 15-16 (0:26) rest.\n- Main melody opening (a): A3 C4 E4 A4 A4 G#4 E4 F4 E4 D4 ...\n",
+  "title": "Muspelheim Burns",
+  "role": "Boss: Surtr",
+  "blurb": "A fast 4/4 in A harmonic minor: an anvil of kicks, a piano ostinato and a pounding bass under a bowed horn.",
+  "tempo": 126,
+  "meter": 4,
+  "tonic": "A",
+  "mode": "harmonic_minor",
+  "instruments": [
+   "bass",
+   "bowed",
+   "ocarina",
+   "percussion",
+   "piano"
+  ],
+  "plays": "Surtr, Lord of Muspelheim",
+  "n_layers": 6
+ },
+ {
+  "id": "asgard_hel",
+  "key": "2cde929f8d249b59",
+  "game": "asgard",
+  "duration_s": 50.0,
+  "peak_dbfs": -4.65,
+  "lufs": -18.0,
+  "seam_ratio": 0.403,
+  "quiet_seconds": 0,
+  "ogg_bytes": 392291,
+  "ogg_peak_dbfs": -4.61,
+  "ogg_seam_ratio": 0.433,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 6.21,
+    "key": "B",
+    "mode": "aeolian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 6.21,
+    "end_s": 18.62,
+    "key": "B",
+    "mode": "aeolian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 18.62,
+    "end_s": 31.03,
+    "key": "B",
+    "mode": "aeolian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 31.03,
+    "end_s": 43.45,
+    "key": "B",
+    "mode": "aeolian"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 43.45,
+    "end_s": 49.98,
+    "key": "B",
+    "mode": "aeolian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### Niflheim\n\nA slow waltz in B aeolian: a cold singing bowl, bowed strings and a lone musicbox in the frost.\n\n- Key and mode: B aeolian; tempo 58 bpm; 3/4; length 0:49 (16 bars), loops seamlessly.\n- Instruments: musicbox, bowed, glass, bass, brush/shaker/kick.\n- Motif (degrees 5 3 1 b7,, in note names): F#4 D4 B3 G#3.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:06) A; bars 7-10 (0:18) B; bars 11-14 (0:31) A2; bars 15-16 (0:43) rest.\n- Main melody opening (a): F#4 D4 B3 G#3 G3 B3 A3 ...\n",
+  "title": "Niflheim",
+  "role": "Boss: Hel",
+  "blurb": "A slow waltz in B aeolian: a cold singing bowl, bowed strings and a lone musicbox in the frost.",
+  "tempo": 58,
+  "meter": 3,
+  "tonic": "B",
+  "mode": "aeolian",
+  "instruments": [
+   "bass",
+   "bowed",
+   "glass",
+   "musicbox",
+   "percussion"
+  ],
+  "plays": "Hel, Queen of Niflheim",
+  "n_layers": 5
+ },
+ {
+  "id": "asgard_ragnarok",
+  "key": "c0fb918d0f806f99",
+  "game": "asgard",
+  "duration_s": 40.0,
+  "peak_dbfs": -4.97,
+  "lufs": -16.0,
+  "seam_ratio": 0.317,
+  "quiet_seconds": 0,
+  "ogg_bytes": 354595,
+  "ogg_peak_dbfs": -5.16,
+  "ogg_seam_ratio": 0.112,
+  "sections": [
+   {
+    "name": "intro",
+    "start_bar": 1,
+    "bars": 2,
+    "start_s": 0.0,
+    "end_s": 5.0,
+    "key": "E",
+    "mode": "aeolian"
+   },
+   {
+    "name": "A",
+    "start_bar": 3,
+    "bars": 4,
+    "start_s": 5.0,
+    "end_s": 15.0,
+    "key": "E",
+    "mode": "aeolian"
+   },
+   {
+    "name": "B",
+    "start_bar": 7,
+    "bars": 4,
+    "start_s": 15.0,
+    "end_s": 25.0,
+    "key": "E",
+    "mode": "aeolian"
+   },
+   {
+    "name": "A2",
+    "start_bar": 11,
+    "bars": 4,
+    "start_s": 25.0,
+    "end_s": 35.0,
+    "key": "E",
+    "mode": "aeolian"
+   },
+   {
+    "name": "rest",
+    "start_bar": 15,
+    "bars": 2,
+    "start_s": 35.0,
+    "end_s": 40.0,
+    "key": "E",
+    "mode": "aeolian"
+   }
+  ],
+  "bars": 16,
+  "summary": "### Ragnarok\n\nBoss theme: a heavy 4/4 in E aeolian, bowed low strings, a horn-like ocarina lead, kick and shaker.\n\n- Key and mode: E aeolian; tempo 96 bpm; 4/4; length 0:40 (16 bars), loops seamlessly.\n- Instruments: ocarina, bowed, bass, brush/shaker/kick, harp.\n- Motif (degrees 1 1 b3 5,, in note names): E4 E4 F#4 B3.\n- Form: bars 1-2 (0:00) intro; bars 3-6 (0:05) A; bars 7-10 (0:15) B; bars 11-14 (0:25) A2; bars 15-16 (0:35) rest.\n- Main melody opening (a): E4 E4 F#4 B4 A4 G4 E4 C#4 E4 F#4 ...\n",
+  "title": "Ragnarok",
+  "role": "Boss: the first Asgard theme, kept in the library",
+  "blurb": "Boss theme: a heavy 4/4 in E aeolian, bowed low strings, a horn-like ocarina lead, kick and shaker.",
+  "tempo": 96,
+  "meter": 4,
+  "tonic": "E",
+  "mode": "aeolian",
+  "instruments": [
+   "bass",
+   "bowed",
+   "harp",
+   "ocarina",
+   "percussion"
+  ],
+  "plays": null,
+  "n_layers": 6
+ }
+]

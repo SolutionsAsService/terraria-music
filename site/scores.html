@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scores · Terraria Music</title>
+<meta name="description" content="How a Terraria Music score is written: key, mode, layers, phrases, sections.">
+<link rel="canonical" href="https://terraria-music.shadw.app/scores">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ece3cf">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scores · Terraria Music">
+<meta property="og:description" content="How a Terraria Music score is written: key, mode, layers, phrases, sections.">
+<meta property="og:url" content="https://terraria-music.shadw.app/scores">
+<meta property="og:image" content="https://terraria-music.shadw.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Terraria Music, home"><img src="favicon.svg" width="28" height="28" alt=""><span>TERRARIA<b>MUSIC</b></span></a>
+  <nav aria-label="Main"><a href="index.html">Wall</a><a href="khemet.html">Khemet</a><a href="asgard.html">Asgard</a><a href="scores.html" aria-current=page>Scores</a><a href="about.html">About</a></nav>
+</header>
+<main id="main">
+<section class="gamehead"><p class="kicker">The format</p><h1>Scores</h1><p class="lede">A score is one JSON file. The same score always renders the same audio, so the file is the music.</p></section>
+<section class="prose">
+<h2>What is in one</h2>
+<ul><li><code>tempo</code>, <code>meter</code>, <code>key</code>, <code>mode</code> (major, minor, dorian, phrygian, lydian, mixolydian, harmonic_minor ...), a <code>seed</code> for the small human wobbles.</li>
+<li><code>layers</code>: each is a role (<code>lead</code>, <code>pad</code>, <code>bass</code>, <code>arp</code>, <code>perc</code>, <code>sparkle</code>) and an instrument (<code>bowed</code>, <code>ocarina</code>, <code>kalimba</code>, <code>glass</code> ...).</li>
+<li><code>phrases</code>: a melody in scale degrees, <code>5,:1 1:1.5</code> meaning degree 5 an octave down for one beat, then degree 1 for a beat and a half.</li>
+<li><code>progs</code> and <code>sections</code>: chords per bar and which layers play how loudly in each part. The last section is a quiet chord that leads back into the first, so the loop closes.</li></ul>
+<h2>Render one</h2>
+<pre><code>pip install numpy pillow soundfile
+PYTHONPATH=tools python3 tools/build.py</code></pre>
+<h2>A whole score: Niflheim</h2>
+<pre><code>{
+ &quot;meta&quot;: {
+  &quot;id&quot;: &quot;asgard_hel&quot;,
+  &quot;title&quot;: &quot;Niflheim&quot;,
+  &quot;game&quot;: &quot;Asgard&quot;,
+  &quot;role&quot;: &quot;Boss: Hel&quot;,
+  &quot;description&quot;: &quot;A slow waltz in B aeolian: a cold singing bowl, bowed strings and a lone musicbox in the frost.&quot;
+ },
+ &quot;tempo&quot;: 58,
+ &quot;meter&quot;: 3,
+ &quot;key&quot;: &quot;B&quot;,
+ &quot;mode&quot;: &quot;aeolian&quot;,
+ &quot;seed&quot;: &quot;hel&quot;,
+ &quot;motif&quot;: &quot;5 3 1 b7,&quot;,
+ &quot;room&quot;: {
+  &quot;rt60&quot;: 4.0,
+  &quot;wet&quot;: 1.0
+ },
+ &quot;master&quot;: {
+  &quot;lufs&quot;: -18,
+  &quot;tape&quot;: 0.3
+ },
+ &quot;layers&quot;: {
+  &quot;lead&quot;: {
+   &quot;role&quot;: &quot;lead&quot;,
+   &quot;inst&quot;: &quot;musicbox&quot;,
+   &quot;oct&quot;: 0,
+   &quot;pan&quot;: 0.2,
+   &quot;send&quot;: 0.6,
+   &quot;gain&quot;: 0.9
+  },
+  &quot;bow&quot;: {
+   &quot;role&quot;: &quot;pad&quot;,
+   &quot;inst&quot;: &quot;bowed&quot;,
+   &quot;center&quot;: 46,
+   &quot;n&quot;: 3,
+   &quot;send&quot;: 0.5,
+   &quot;gain&quot;: 0.7
+  },
+  &quot;glass&quot;: {
+   &quot;role&quot;: &quot;sparkle&quot;,
+   &quot;inst&quot;: &quot;glass&quot;,
+   &quot;density&quot;: 0.7,
+   &quot;center&quot;: 82,
+   &quot;send&quot;: 0.8,
+   &quot;gain&quot;: 0.45
+  },
+  &quot;bass&quot;: {
+   &quot;role&quot;: &quot;bass&quot;,
+   &quot;inst&quot;: &quot;bass&quot;,
+   &quot;send&quot;: 0.2,
+   &quot;gain&quot;: 0.6,
+   &quot;pattern&quot;: &quot;r - -&quot;
+  },
+  &quot;kick&quot;: {
+   &quot;role&quot;: &quot;perc&quot;,
+   &quot;sub&quot;: 1,
+   &quot;pattern&quot;: &quot;k - -&quot;,
+   &quot;send&quot;: 0.3,
+   &quot;gain&quot;: 0.5
+  }
+ },
+ &quot;phrases&quot;: {
+  &quot;a&quot;: &quot;5:2 3:1 | 1:2 b7,:1 | 6,:2 1:1 | 7,:3&quot;,
+  &quot;b&quot;: &quot;3:1.5 2:.5 1:1 | 7,:2 6,:1 | 5,:2 6,:1 | 7,:3&quot;
+ },
+ &quot;progs&quot;: {
+  &quot;a&quot;: &quot;Bm | G | Em | F#&quot;,
+  &quot;b&quot;: &quot;G | Bm | Em | F#&quot;
+ },
+ &quot;sections&quot;: [
+  {
+   &quot;name&quot;: &quot;intro&quot;,
+   &quot;chords&quot;: &quot;Bm | G&quot;,
+   &quot;layers&quot;: {
+    &quot;bow&quot;: 0.6,
+    &quot;glass&quot;: 0.6
+   }
+  },
+  {
+   &quot;name&quot;: &quot;A&quot;,
+   &quot;chords&quot;: &quot;@a&quot;,
+   &quot;layers&quot;: {
+    &quot;lead&quot;: 1,
+    &quot;bow&quot;: 0.7,
+    &quot;glass&quot;: 0.5,
+    &quot;bass&quot;: 0.5,
+    &quot;kick&quot;: 0.4
+   },
+   &quot;melody&quot;: &quot;a&quot;
+  },
+  {
+   &quot;name&quot;: &quot;B&quot;,
+   &quot;chords&quot;: &quot;@b&quot;,
+   &quot;layers&quot;: {
+    &quot;lead&quot;: 1,
+    &quot;bow&quot;: 0.8,
+    &quot;glass&quot;: 0.6,
+    &quot;bass&quot;: 0.6,
+    &quot;kick&quot;: 0.6
+   },
+   &quot;melody&quot;: &quot;b&quot;
+  },
+  {
+   &quot;name&quot;: &quot;A2&quot;,
+   &quot;chords&quot;: &quot;@a&quot;,
+   &quot;layers&quot;: {
+    &quot;lead&quot;: 1,
+    &quot;bow&quot;: 0.8,
+    &quot;glass&quot;: 0.6,
+    &quot;bass&quot;: 0.6,
+    &quot;kick&quot;: 0.6
+   },
+   &quot;melody&quot;: &quot;a&quot;,
+   &quot;xform&quot;: {
+    &quot;oct&quot;: 1
+   }
+  },
+  {
+   &quot;name&quot;: &quot;rest&quot;,
+   &quot;chords&quot;: &quot;Bm | Bm&quot;,
+   &quot;layers&quot;: {
+    &quot;bow&quot;: 0.5,
+    &quot;glass&quot;: 0.5
+   },
+   &quot;rit&quot;: 2
+  }
+ ]
+}</code></pre>
+<p class="small">The renderer is <code>gdmusic</code>, vendored in <code>tools/gdmusic</code> from the gdada repository.</p>
+</section>
+</main>
+<footer class="foot">
+  <p>Scores by SolutionsAsService, rendered by <code>gdmusic</code> (deterministic: the same score is always the same audio). Not affiliated with Re-Logic. Terraria is a trademark of its owner.</p>
+  <p class="small">Every figure on this site is computed from the scores and the rendered audio. How a track <em>sounds</em> in the game is unverified until a person has played it there.</p>
+</footer>
+<script src="player.js" defer></script>
+</body>
+</html>

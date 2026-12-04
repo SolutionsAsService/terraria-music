@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Tracks",
+    "value": 11,
+    "how": "count of scores in scores/*/"
+  },
+  {
+    "label": "Total length",
+    "value": "8:07",
+    "how": "sum of the decoded loop lengths"
+  },
+  {
+    "label": "Wired to a boss",
+    "value": 8,
+    "how": "tracks whose id is a music_track in a mod's npcs.json"
+  },
+  {
+    "label": "Worst loop seam",
+    "value": 0.94,
+    "how": "largest step across the wrap divided by the largest step beside it; under 1.5 is clean"
+  },
+  {
+    "label": "Highest peak",
+    "value": -2.17,
+    "how": "dBFS of the decoded OGG; below 0 means no clipping"
+  },
+  {
+    "label": "OGG size",
+    "value": "4473 KB",
+    "how": "sum of site/audio/*.ogg"
+  }
+]

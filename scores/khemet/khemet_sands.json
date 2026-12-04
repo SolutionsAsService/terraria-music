@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "id": "khemet_sands",
+  "title": "Sands of Ra",
+  "game": "Khemet",
+  "role": "Ambient: the desert",
+  "description": "A calm 4/4 in E phrygian: kalimba and a breathy flute over a drone, with a slow hand-drum."
+ },
+ "tempo": 78,
+ "meter": 4,
+ "key": "E",
+ "mode": "phrygian",
+ "seed": "sands",
+ "motif": "1 b2 1 b7,",
+ "room": {
+  "rt60": 2.8,
+  "wet": 0.9
+ },
+ "master": {
+  "lufs": -20,
+  "tape": 0.3
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "wflute",
+   "oct": 1,
+   "pan": 0.15,
+   "send": 0.5,
+   "gain": 0.95
+  },
+  "kal": {
+   "role": "arp",
+   "inst": "kalimba",
+   "center": 64,
+   "n": 4,
+   "pattern": "0 2 1 3",
+   "sub": 2,
+   "send": 0.5,
+   "gain": 0.5
+  },
+  "pad": {
+   "role": "pad",
+   "inst": "pad",
+   "center": 52,
+   "n": 4,
+   "send": 0.5,
+   "gain": 0.5
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.15,
+   "gain": 0.7,
+   "pattern": "r - - 5"
+  },
+  "drum": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "k - - s - k - -",
+   "send": 0.25,
+   "gain": 0.4
+  }
+ },
+ "phrases": {
+  "a": "1:2 b2:1 1:1 | b3:2 b2:1 1:1 | 7,:1 1:1 b2:2 | 1:4",
+  "b": "5:2 b6:1 5:1 | 4:2 b3:2 | b2:1 b3:1 b2:1 1:1 | 1:4"
+ },
+ "progs": {
+  "a": "Em | F | Em | D F",
+  "b": "Am | F | Em | B"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "Em | F",
+   "layers": {
+    "pad": 0.5,
+    "kal": 0.5
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "kal": 0.6,
+    "pad": 0.4,
+    "bass": 0.5,
+    "drum": 0.5
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "kal": 0.7,
+    "pad": 0.5,
+    "bass": 0.6,
+    "drum": 0.6
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "kal": 0.6,
+    "pad": 0.5,
+    "bass": 0.5,
+    "drum": 0.5
+   },
+   "melody": "a",
+   "xform": {
+    "orn": 0.3
+   }
+  },
+  {
+   "name": "coda",
+   "chords": "Em | Em",
+   "layers": {
+    "pad": 0.5,
+    "kal": 0.4
+   },
+   "rit": 2,
+   "dyn": [
+    0.7,
+    0.4
+   ]
+  }
+ ]
+}

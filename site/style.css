@@ -1,0 +1,108 @@
+/* Terraria Music: a cut-paper poster. Cream stock, black ink, two spot colours (lapis for Khemet, rune red for Asgard).
+   Tape strips are the signature: each track is a label glued onto its own printed spectrogram. */
+:root{--paper:#ece3cf;--paper2:#e0d4b9;--ink:#14110d;--mute:#5a5043;--lapis:#1b6b86;--gold:#d9a521;--rune:#b3261e;--r:2px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,"Times New Roman",serif;
+ background-image:radial-gradient(rgba(20,17,13,.07) 1px,transparent 1.2px);background-size:7px 7px}
+a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--rune);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:20}
+.skip:focus{left:0}
+code{font:.9em/1 ui-monospace,Consolas,monospace;background:var(--paper2);padding:.12em .35em}
+pre{background:var(--ink);color:var(--paper);padding:1rem;overflow:auto;font-size:.82rem;line-height:1.45}
+pre code{background:none;padding:0;font-size:inherit}
+h1,h2,.brand,.kicker,.top nav a{font-family:Impact,Haettenschweiler,"Arial Narrow Bold","Franklin Gothic Condensed",sans-serif;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
+h2{font-size:1.5rem;margin:0 0 .4rem}
+.kicker{font-size:.95rem;color:var(--rune);margin:0 0 .2rem;letter-spacing:.12em}
+.kicker a{color:inherit}
+.lede{font-size:1.15rem;max-width:44rem;margin:.6rem 0 0}
+.small,small{color:var(--mute);font-size:.9rem}
+/* chrome */
+.top{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:.5rem 1rem;flex-wrap:wrap;border-bottom:4px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-size:1.2rem;line-height:1}
+.brand b{background:var(--ink);color:var(--paper);margin-left:.3em;padding:.1em .3em;font-weight:400;transform:rotate(-2deg);display:inline-block}
+.brand:hover{background:none;color:var(--ink)}
+.top nav{display:flex;flex-wrap:wrap}
+.top nav a{text-decoration:none;padding:.55rem .75rem;min-height:44px;display:inline-flex;align-items:center;font-size:1rem}
+.top nav a[aria-current=page]{background:var(--ink);color:var(--paper)}
+main{max-width:1240px;margin:0 auto;padding:0 1rem 3rem}
+.foot{max-width:1240px;margin:0 auto;padding:1.2rem 1rem 3rem;border-top:4px solid var(--ink)}
+.foot p{margin:.3rem 0;max-width:52rem}
+/* hero */
+.hero{padding:1rem 0 .6rem}
+h1{margin:0;line-height:.86}
+.hero h1{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.15em .3em;font-size:clamp(3rem,10.5vw,7.6rem)}
+.hero .w1{display:inline-block;transform:rotate(-1.2deg)}
+.hero .w2{display:inline-block;background:var(--ink);color:var(--paper);padding:0 .12em;transform:rotate(1.4deg);box-shadow:.06em .06em 0 var(--rune)}
+.hero .lede{margin-top:.8rem}
+/* the wall of tapes */
+.wall{display:grid;grid-template-columns:1fr 1fr;gap:0 1.4rem;align-items:start;margin-top:.4rem}
+.col h2{font-size:1.25rem;border-bottom:3px solid var(--ink);margin:0 0 .5rem;padding-bottom:.15rem}
+.col h2 a{text-decoration:none;display:block}
+.col h2 small{font-family:Georgia,serif;text-transform:none;letter-spacing:0;font-size:.85rem}
+.tapes{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.tape{display:grid;grid-template-columns:48px minmax(0,38%) minmax(0,1fr);align-items:stretch;min-height:56px;background:var(--paper2);box-shadow:3px 3px 0 var(--ink);border:2px solid var(--ink)}
+.tape:nth-child(odd){transform:rotate(-.25deg)}.tape:nth-child(even){transform:rotate(.2deg)}
+.pl{border:0;border-right:2px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer;display:grid;place-items:center;min-height:48px;padding:0}
+.tape-khemet .pl{background:var(--lapis)}.tape-asgard .pl{background:var(--rune)}
+.pl:hover{filter:brightness(1.15)}
+.ico{width:0;height:0;border-left:15px solid currentColor;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.pl[aria-pressed=true] .ico{width:14px;height:16px;border:0;border-left:5px solid currentColor;border-right:5px solid currentColor;margin-left:0}
+.lab{display:flex;flex-direction:column;justify-content:center;padding:.25rem .55rem;background:var(--paper);border-right:2px solid var(--ink);min-width:0}
+.ti{font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase;letter-spacing:.03em;font-size:1.02rem;line-height:1.05;text-decoration:none;overflow-wrap:anywhere}
+.me{font-size:.74rem;color:var(--mute);line-height:1.2;margin-top:.15rem}
+.strip{position:relative;background-size:100% 100%;background-color:var(--paper);image-rendering:pixelated;cursor:pointer;min-height:48px;touch-action:pan-y}
+.head{position:absolute;top:0;bottom:0;left:0;width:3px;background:var(--ink);box-shadow:0 0 0 1px var(--paper);pointer-events:none;opacity:0}
+.tape.on .head{opacity:1}
+.tape.on{box-shadow:3px 3px 0 var(--gold),3px 3px 0 2px var(--ink)}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.6rem;border-top:4px solid var(--ink);padding-top:1rem}
+.cols3 article:nth-child(2){transform:rotate(.4deg)}
+.cols3 p{margin:.2rem 0}
+/* inner pages */
+.gamehead,.trackhead{padding:1.2rem 0 .6rem;border-bottom:4px solid var(--ink);margin-bottom:1rem}
+.gamehead h1,.trackhead h1{font-size:clamp(2.6rem,8vw,5.5rem)}
+.gamehead-khemet h1,.trackhead-khemet h1{text-decoration:underline;text-decoration-color:var(--lapis);text-decoration-thickness:.1em}
+.gamehead-asgard h1,.trackhead-asgard h1{text-decoration:underline;text-decoration-color:var(--rune);text-decoration-thickness:.1em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:1.4rem}
+.card .tape{grid-template-columns:48px minmax(0,34%) minmax(0,1fr);min-height:84px;margin-bottom:.4rem}
+.card p{margin:.3rem 0}
+.stage .tape{min-height:120px;grid-template-columns:56px minmax(0,26%) minmax(0,1fr)}
+.stage .strip{min-height:120px}
+.form{list-style:none;display:flex;margin:.5rem 0 0;padding:0;border:2px solid var(--ink)}
+.form li{display:flex;flex-direction:column;padding:.25rem .4rem;border-right:2px solid var(--ink);font-size:.8rem;min-width:0;background:var(--paper)}
+.form li:last-child{border-right:0}.form li:nth-child(even){background:var(--paper2)}
+.form span{font-family:Impact,sans-serif;text-transform:uppercase;letter-spacing:.04em;overflow:hidden;text-overflow:ellipsis}.form em{color:var(--mute);font-style:normal}
+.facts{margin-top:1.2rem}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem;margin:0 0 1rem}
+dl div{border:2px solid var(--ink);padding:.4rem .6rem;background:var(--paper2)}
+dt{font-family:Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:.8rem;color:var(--rune)}
+dd{margin:0;font-size:1.2rem}
+.dl a{font-weight:700}
+.use{margin-top:1rem;border-top:4px solid var(--ink);padding-top:.8rem}
+.prose{max-width:50rem}
+.prose h2{margin-top:1.6rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:2px solid var(--ink);padding:.4rem .6rem;text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:var(--paper);font-family:Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.05em}
+tbody th{background:var(--paper2);font-weight:700}
+/* narrow screens: one column, tighter tapes so the whole wall stays on the first screen */
+@media (max-width:820px){
+ .wall{grid-template-columns:1fr;gap:.6rem}
+ .cols3{grid-template-columns:1fr}
+ .hero h1{font-size:clamp(2.6rem,15vw,5rem)}
+}
+@media (max-width:520px){
+ .top{padding:.2rem .5rem;flex-wrap:nowrap;border-bottom-width:3px}.top nav a{padding:.4rem .42rem;min-height:44px;font-size:.85rem}
+ .brand span{display:none}
+ .hero{padding:.4rem 0 .35rem}.hero h1{font-size:clamp(2.2rem,11.5vw,3.4rem);flex-wrap:nowrap;white-space:nowrap}.hero .lede{display:none}
+ .col h2{font-size:1.05rem;margin-bottom:.3rem}
+ .tapes{gap:.3rem}
+ .tape{grid-template-columns:44px minmax(0,46%) minmax(0,1fr);min-height:44px}
+ .pl{min-height:44px}.strip{min-height:44px}
+ .lab{padding:.1rem .4rem}.ti{font-size:.9rem}.me{display:none}
+ .stage .tape{grid-template-columns:48px minmax(0,34%) minmax(0,1fr)}
+ .stage .me{display:block}
+}
+@media (prefers-reduced-motion:reduce){.tape{transform:none!important}}

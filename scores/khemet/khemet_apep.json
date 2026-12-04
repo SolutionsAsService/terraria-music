@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "id": "khemet_apep",
+  "title": "Coils of Apep",
+  "game": "Khemet",
+  "role": "Boss: Apep",
+  "description": "A rolling 6/8 in F sharp harmonic minor: a coiling pizzicato ostinato, heavy kicks and a bowed horn, the serpent that eats the sun."
+ },
+ "tempo": 108,
+ "meter": 6,
+ "key": "F#",
+ "mode": "harmonic_minor",
+ "seed": "apep",
+ "motif": "1 b2 3 b2",
+ "room": {
+  "rt60": 2.0,
+  "wet": 0.55
+ },
+ "master": {
+  "lufs": -15,
+  "tape": 0.08
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "ocarina",
+   "oct": 0,
+   "pan": 0.1,
+   "send": 0.35,
+   "gain": 0.9
+  },
+  "bow": {
+   "role": "pad",
+   "inst": "bowed",
+   "center": 44,
+   "n": 3,
+   "send": 0.3,
+   "gain": 0.7
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.1,
+   "gain": 1.0,
+   "pattern": "r - r - 5 -"
+  },
+  "kick": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "k - - k - -",
+   "send": 0.1,
+   "gain": 0.95
+  },
+  "shk": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "- s s - s s",
+   "send": 0.1,
+   "gain": 0.3
+  },
+  "coil": {
+   "role": "arp",
+   "inst": "pizz",
+   "center": 58,
+   "n": 4,
+   "pattern": "0 1 2 1 0 3",
+   "sub": 1,
+   "send": 0.25,
+   "gain": 0.55
+  }
+ },
+ "phrases": {
+  "a": "1:1.5 b2:.5 1:1 b7,:1 b6,:1 | 1:3 5,:3 | 1:1.5 b2:.5 3:1 b2:1 1:1 | 1:6",
+  "b": "5:1.5 b6:.5 5:1 3:1 b2:1 | 1:3 7,:3 | b6,:1.5 7,:.5 1:1 b2:1 3:1 | 1:6"
+ },
+ "progs": {
+  "a": "F#m | G | F#m | C#7",
+  "b": "Bm | F#m | G | C#"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "F#m | G",
+   "layers": {
+    "bow": 0.6,
+    "kick": 0.7,
+    "coil": 0.6
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.7,
+    "bass": 0.9,
+    "kick": 1,
+    "shk": 0.6,
+    "coil": 0.7
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "bass": 1,
+    "kick": 1,
+    "shk": 0.8,
+    "coil": 0.9
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "bass": 1,
+    "kick": 1,
+    "shk": 0.9,
+    "coil": 0.9
+   },
+   "melody": "a",
+   "xform": {
+    "oct": 1,
+    "orn": 0.3
+   }
+  },
+  {
+   "name": "rest",
+   "chords": "F#m | F#m",
+   "layers": {
+    "bow": 0.5
+   }
+  }
+ ]
+}

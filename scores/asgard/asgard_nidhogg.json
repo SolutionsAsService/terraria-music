@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "id": "asgard_nidhogg",
+  "title": "Roots of Yggdrasil",
+  "game": "Asgard",
+  "role": "Boss: Nidhogg",
+  "description": "A slow 4/4 in F phrygian: a drone of bowed strings, a gnawing bass and glass chimes high in the branches."
+ },
+ "tempo": 72,
+ "meter": 4,
+ "key": "F",
+ "mode": "phrygian",
+ "seed": "nidhogg",
+ "motif": "1 b2 b3 b2",
+ "room": {
+  "rt60": 3.2,
+  "wet": 0.9
+ },
+ "master": {
+  "lufs": -17,
+  "tape": 0.2
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "ocarina",
+   "oct": -1,
+   "pan": -0.1,
+   "send": 0.5,
+   "gain": 0.85
+  },
+  "bow": {
+   "role": "pad",
+   "inst": "bowed",
+   "center": 41,
+   "n": 3,
+   "send": 0.4,
+   "gain": 0.8
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.15,
+   "gain": 0.9,
+   "pattern": "r - - r - - 5 -"
+  },
+  "kick": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "k - - - - - k -",
+   "send": 0.2,
+   "gain": 0.8
+  },
+  "glass": {
+   "role": "sparkle",
+   "inst": "glass",
+   "density": 0.8,
+   "center": 84,
+   "send": 0.7,
+   "gain": 0.4
+  }
+ },
+ "phrases": {
+  "a": "1:2 b2:1 1:1 | b3:3 b2:1 | 1:2 7,:1 b6,:1 | 1:4",
+  "b": "5:2 b6:1 5:1 | 4:2 b3:2 | b2:2 1:1 b2:1 | 1:4"
+ },
+ "progs": {
+  "a": "Fm | Gb | Fm | Eb Fm",
+  "b": "Cm | Db | Fm | C"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "Fm | Gb",
+   "layers": {
+    "bow": 0.7,
+    "glass": 0.5
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "bass": 0.8,
+    "kick": 0.7,
+    "glass": 0.5
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "bow": 0.9,
+    "bass": 0.9,
+    "kick": 0.9,
+    "glass": 0.7
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.9,
+    "bass": 0.9,
+    "kick": 0.9,
+    "glass": 0.6
+   },
+   "melody": "a",
+   "xform": {
+    "steps": 2
+   }
+  },
+  {
+   "name": "rest",
+   "chords": "Fm | Fm",
+   "layers": {
+    "bow": 0.5,
+    "glass": 0.4
+   },
+   "rit": 2
+  }
+ ]
+}

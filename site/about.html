@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Terraria Music</title>
+<meta name="description" content="What Terraria Music measures, what it does not, and who made it.">
+<link rel="canonical" href="https://terraria-music.shadw.app/about">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ece3cf">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About · Terraria Music">
+<meta property="og:description" content="What Terraria Music measures, what it does not, and who made it.">
+<meta property="og:url" content="https://terraria-music.shadw.app/about">
+<meta property="og:image" content="https://terraria-music.shadw.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Terraria Music, home"><img src="favicon.svg" width="28" height="28" alt=""><span>TERRARIA<b>MUSIC</b></span></a>
+  <nav aria-label="Main"><a href="index.html">Wall</a><a href="khemet.html">Khemet</a><a href="asgard.html">Asgard</a><a href="scores.html">Scores</a><a href="about.html" aria-current=page>About</a></nav>
+</header>
+<main id="main">
+<section class="gamehead"><p class="kicker">About</p><h1>What this is, and how sure</h1>
+<p class="lede">A library of the music for two Terraria mods, <code>terraria-khemet</code> and <code>terraria-asgard</code>, with a player and the scores behind every track.</p></section>
+<section class="prose">
+<h2>Measured</h2>
+<p>These come from the rendered audio, computed by <code>tools/build.py</code> and re-derived by <code>tools/check_site.py</code>.</p>
+<table><thead><tr><th>Figure</th><th>Value</th><th>How</th></tr></thead><tbody><tr><th scope="row">Tracks</th><td>11</td><td>count of scores in scores/*/</td></tr><tr><th scope="row">Total length</th><td>8:07</td><td>sum of the decoded loop lengths</td></tr><tr><th scope="row">Wired to a boss</th><td>8</td><td>tracks whose id is a music_track in a mod&#x27;s npcs.json</td></tr><tr><th scope="row">Worst loop seam</th><td>0.94</td><td>largest step across the wrap divided by the largest step beside it; under 1.5 is clean</td></tr><tr><th scope="row">Highest peak</th><td>-2.17</td><td>dBFS of the decoded OGG; below 0 means no clipping</td></tr><tr><th scope="row">OGG size</th><td>4473 KB</td><td>sum of site/audio/*.ogg</td></tr></tbody></table>
+<h2>Not verified</h2>
+<ul><li><strong>How it sounds.</strong> Nobody has listened to these as music critics; the loudness and seam numbers show they are clean loops, not that they are good.</li>
+<li><strong>In the game.</strong> The real tModLoader server loads the mods with the tracks inside. A game client was not run, so what plays in a boss fight is unverified.</li>
+<li><strong>Taste.</strong> The tracks come from small rule-based instruments (felt piano, bowed strings, ocarina). They are not recordings.</li></ul>
+<h2>Credit</h2><p>Scores and code by SolutionsAsService. Built with <code>gdmusic</code>.</p>
+</section>
+</main>
+<footer class="foot">
+  <p>Scores by SolutionsAsService, rendered by <code>gdmusic</code> (deterministic: the same score is always the same audio). Not affiliated with Re-Logic. Terraria is a trademark of its owner.</p>
+  <p class="small">Every figure on this site is computed from the scores and the rendered audio. How a track <em>sounds</em> in the game is unverified until a person has played it there.</p>
+</footer>
+<script src="player.js" defer></script>
+</body>
+</html>

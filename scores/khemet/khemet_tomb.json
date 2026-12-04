@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "id": "khemet_tomb",
+  "title": "The Forgotten Pharaoh",
+  "game": "Khemet",
+  "role": "Boss: the Forgotten Pharaoh",
+  "description": "A heavy 4/4 in C phrygian: a low drone, slow kicks and a bowed lament with the flute far above."
+ },
+ "tempo": 66,
+ "meter": 4,
+ "key": "C",
+ "mode": "phrygian",
+ "seed": "tomb",
+ "motif": "1 b2 b3 1",
+ "room": {
+  "rt60": 3.4,
+  "wet": 0.9
+ },
+ "master": {
+  "lufs": -17,
+  "tape": 0.2
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "flute",
+   "oct": 0,
+   "pan": 0.1,
+   "send": 0.5,
+   "gain": 0.85
+  },
+  "bow": {
+   "role": "pad",
+   "inst": "bowed",
+   "center": 40,
+   "n": 3,
+   "send": 0.4,
+   "gain": 0.85
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.15,
+   "gain": 0.9,
+   "pattern": "r - - - 5 - - -"
+  },
+  "kick": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "k - - - k - - k",
+   "send": 0.2,
+   "gain": 0.85
+  },
+  "glass": {
+   "role": "sparkle",
+   "inst": "glass",
+   "density": 0.6,
+   "center": 84,
+   "send": 0.7,
+   "gain": 0.35
+  }
+ },
+ "phrases": {
+  "a": "1:2 b2:1 b3:1 | 1:3 7,:1 | b6,:2 7,:1 1:1 | 1:4",
+  "b": "5:2 b6:1 5:1 | b3:2 b2:2 | 1:1 b2:1 1:1 7,:1 | 1:4"
+ },
+ "progs": {
+  "a": "Cm | Db | Cm | Bb Cm",
+  "b": "Gm | Ab | Cm | G"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "Cm | Db",
+   "layers": {
+    "bow": 0.7,
+    "glass": 0.5
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "bass": 0.8,
+    "kick": 0.7,
+    "glass": 0.4
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "bow": 0.9,
+    "bass": 0.9,
+    "kick": 0.9,
+    "glass": 0.6
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.9,
+    "bass": 0.9,
+    "kick": 0.9,
+    "glass": 0.5
+   },
+   "melody": "a",
+   "xform": {
+    "steps": 2
+   }
+  },
+  {
+   "name": "rest",
+   "chords": "Cm | Cm",
+   "layers": {
+    "bow": 0.5,
+    "glass": 0.4
+   },
+   "rit": 2
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "id": "asgard_fenrir",
+  "title": "The Bound Wolf",
+  "game": "Asgard",
+  "role": "Boss: Fenrir",
+  "description": "A hunting 4/4 in D phrygian: low strings, a driving kick and a wooden flute that snarls up the scale."
+ },
+ "tempo": 116,
+ "meter": 4,
+ "key": "D",
+ "mode": "phrygian",
+ "seed": "fenrir",
+ "motif": "1 b2 1 5,",
+ "room": {
+  "rt60": 1.8,
+  "wet": 0.5
+ },
+ "master": {
+  "lufs": -16,
+  "tape": 0.08
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "wflute",
+   "oct": 0,
+   "pan": 0.1,
+   "send": 0.3,
+   "gain": 0.9
+  },
+  "bow": {
+   "role": "pad",
+   "inst": "bowed",
+   "center": 43,
+   "n": 3,
+   "send": 0.3,
+   "gain": 0.7
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.1,
+   "gain": 0.95,
+   "pattern": "r r 5 r r r o r"
+  },
+  "kick": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "k - k - k - - k",
+   "send": 0.1,
+   "gain": 0.95
+  },
+  "shk": {
+   "role": "perc",
+   "sub": 2,
+   "pattern": "s s - s s - s -",
+   "send": 0.1,
+   "gain": 0.3
+  },
+  "arp": {
+   "role": "arp",
+   "inst": "pizz",
+   "center": 57,
+   "n": 4,
+   "pattern": "0 1 2 1",
+   "sub": 2,
+   "send": 0.2,
+   "gain": 0.5
+  }
+ },
+ "phrases": {
+  "a": "1:1 b2:.5 1:.5 5,:1 1:1 | b3:1.5 b2:.5 1:2 | 1:1 b2:.5 1:.5 5,:1 b7,:1 | 1:4",
+  "b": "5:1 b6:1 5:1 4:1 | 3:2 b2:2 | 5:1 b6:1 5:1 b3:1 | b2:1 1:3"
+ },
+ "progs": {
+  "a": "Dm | Eb | Dm | Gm C",
+  "b": "Gm | Dm | Eb | A"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "Dm | Eb",
+   "layers": {
+    "bow": 0.6,
+    "kick": 0.6,
+    "bass": 0.5
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.7,
+    "bass": 0.9,
+    "kick": 1,
+    "shk": 0.5,
+    "arp": 0.5
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "bass": 1,
+    "kick": 1,
+    "shk": 0.8,
+    "arp": 0.7
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "bass": 1,
+    "kick": 1,
+    "shk": 0.8,
+    "arp": 0.7
+   },
+   "melody": "a",
+   "xform": {
+    "oct": 1,
+    "orn": 0.3
+   }
+  },
+  {
+   "name": "rest",
+   "chords": "Dm | Dm",
+   "layers": {
+    "bow": 0.4
+   }
+  }
+ ]
+}

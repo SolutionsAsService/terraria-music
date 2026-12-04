@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "id": "asgard_hel",
+  "title": "Niflheim",
+  "game": "Asgard",
+  "role": "Boss: Hel",
+  "description": "A slow waltz in B aeolian: a cold singing bowl, bowed strings and a lone musicbox in the frost."
+ },
+ "tempo": 58,
+ "meter": 3,
+ "key": "B",
+ "mode": "aeolian",
+ "seed": "hel",
+ "motif": "5 3 1 b7,",
+ "room": {
+  "rt60": 4.0,
+  "wet": 1.0
+ },
+ "master": {
+  "lufs": -18,
+  "tape": 0.3
+ },
+ "layers": {
+  "lead": {
+   "role": "lead",
+   "inst": "musicbox",
+   "oct": 0,
+   "pan": 0.2,
+   "send": 0.6,
+   "gain": 0.9
+  },
+  "bow": {
+   "role": "pad",
+   "inst": "bowed",
+   "center": 46,
+   "n": 3,
+   "send": 0.5,
+   "gain": 0.7
+  },
+  "glass": {
+   "role": "sparkle",
+   "inst": "glass",
+   "density": 0.7,
+   "center": 82,
+   "send": 0.8,
+   "gain": 0.45
+  },
+  "bass": {
+   "role": "bass",
+   "inst": "bass",
+   "send": 0.2,
+   "gain": 0.6,
+   "pattern": "r - -"
+  },
+  "kick": {
+   "role": "perc",
+   "sub": 1,
+   "pattern": "k - -",
+   "send": 0.3,
+   "gain": 0.5
+  }
+ },
+ "phrases": {
+  "a": "5:2 3:1 | 1:2 b7,:1 | 6,:2 1:1 | 7,:3",
+  "b": "3:1.5 2:.5 1:1 | 7,:2 6,:1 | 5,:2 6,:1 | 7,:3"
+ },
+ "progs": {
+  "a": "Bm | G | Em | F#",
+  "b": "G | Bm | Em | F#"
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "chords": "Bm | G",
+   "layers": {
+    "bow": 0.6,
+    "glass": 0.6
+   }
+  },
+  {
+   "name": "A",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.7,
+    "glass": 0.5,
+    "bass": 0.5,
+    "kick": 0.4
+   },
+   "melody": "a"
+  },
+  {
+   "name": "B",
+   "chords": "@b",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "glass": 0.6,
+    "bass": 0.6,
+    "kick": 0.6
+   },
+   "melody": "b"
+  },
+  {
+   "name": "A2",
+   "chords": "@a",
+   "layers": {
+    "lead": 1,
+    "bow": 0.8,
+    "glass": 0.6,
+    "bass": 0.6,
+    "kick": 0.6
+   },
+   "melody": "a",
+   "xform": {
+    "oct": 1
+   }
+  },
+  {
+   "name": "rest",
+   "chords": "Bm | Bm",
+   "layers": {
+    "bow": 0.5,
+    "glass": 0.5
+   },
+   "rit": 2
+  }
+ ]
+}
